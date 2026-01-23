@@ -95,7 +95,7 @@ padding: 20px;
 <a href="dashboard.php?page=listproducts">List Produk</a>
 <a href="dashboard.php?page=listcustomers">Customer</a>
 <a href="dashboard.php?page=listtransaksi">Transaksi</a>
-<a href="dashboard.php?page=laporan">Laporan</a>
+<a href="dashboard.php?page=listlaporan">Laporan</a>
 
 </div>
 <div class="header">
